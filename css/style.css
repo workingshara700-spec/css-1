@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Pacifico&display=swap');
+
+
+
+
+#num1 {
+color: rgb(207, 123, 44);
+font-size: 30px;
+text-align: center;
+background-color: rgb(106, 131, 119);
+}
+
+#num2,#num3{
+color: rgb(150, 40, 160);
+font-size: 30px,20px;
+text-align: center;
+}
+
+#num4 {
+    color: rgba(253, 252, 253, 0.897);
+    font-size: 30px;
+    text-align: auto;
+    background-color: rosybrown;
+}
+
+
+#para1 {
+    color: rgb(34, 138, 156);
+    font-size: 20px;
+text-align: justify;
+font-family:Dancing Script,Smooch Sans;
+line-height: 150%;
+}
+
+	
+#para2{
+    color: saddlebrown;
+    font-size: 20px;
+    text-align: justify;
+    font-family:Smooch Sans;
+    background-color: lightgrey;
+    line-height: 150%;
+}
+
+span{
+    font-size: 45px;
+    font-weight: bold;
+    color: rgb(33, 24, 168);
+}
+
+a{
+    color: rgb(55, 61, 56);
+    text-decoration: none;
+    font-size:15px;
+    background-color: lightpink;
+    display: block;
+    width:100px;
+    height:20px;
+    font-weight: bold;
+    font-weight: bolder;
+text-align: center;
+line-height:20px,
+}
